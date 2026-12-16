@@ -1,5 +1,9 @@
 # Changelog
 
+## v6.0.1 (2026-12-16)
+
+Databricks connector fixes, Paginated Report Designer UI improvements, and real-time update notifications
+
 ## v5.9.1 (2026-11-19)
 
 VTAB Reporting Studio 5.9.1
