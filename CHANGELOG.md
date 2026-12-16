@@ -1,5 +1,9 @@
 # Changelog
 
+## v6.0.3 (2026-12-16)
+
+VTAB Reporting Studio v6.0.3
+
 ## v6.0.2 (2026-12-16)
 
 VTAB Reporting Studio v6.0.2
