@@ -4,10 +4,9 @@
 
 VTAB Reporting Studio v6.0.3
 
-## v6.0.2 (2026-12-16)
+## v6.0.2 (2026-12-31)
 
-VTAB Reporting Studio v6.0.2
-
+VTAB Reporting Studio 6.0.2
 ## v6.0.1 (2026-12-31)
 
 VTAB Reporting Studio 6.0.1
