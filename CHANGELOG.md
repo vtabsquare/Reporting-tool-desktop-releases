@@ -8,10 +8,9 @@ VTAB Reporting Studio v6.0.3
 
 VTAB Reporting Studio v6.0.2
 
-## v6.0.1 (2026-12-16)
+## v6.0.1 (2026-12-31)
 
-Databricks connector fixes, Paginated Report Designer UI improvements, and real-time update notifications
-
+VTAB Reporting Studio 6.0.1
 ## v5.9.1 (2026-11-19)
 
 VTAB Reporting Studio 5.9.1
